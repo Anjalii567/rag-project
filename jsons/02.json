@@ -1,0 +1,3183 @@
+{
+    "chunks": [
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 0.0,
+            "end": 3.2800000000000002,
+            "text": " In today's video, I will tell you about the settings and paragraphs"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 3.2800000000000002,
+            "end": 6.38,
+            "text": " I will tell you about the anchor text"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 6.38,
+            "end": 9.84,
+            "text": " If you have found this course awesome, then like this video"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 9.84,
+            "end": 12.34,
+            "text": " Please like and share this video with your friends"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 12.34,
+            "end": 14.08,
+            "text": " In this video, we will make a small project"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 14.08,
+            "end": 15.64,
+            "text": " Which will be a bookmark website"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 15.64,
+            "end": 20.16,
+            "text": " This bookmark will help you to get all your favorite websites"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 20.16,
+            "end": 22.080000000000002,
+            "text": " And you will be able to use it in actual use"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 22.080000000000002,
+            "end": 23.48,
+            "text": " So let's start quickly"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 23.48,
+            "end": 26.48,
+            "text": " In the comment section, click the SIGMA BATCH OP"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 26.48,
+            "end": 27.84,
+            "text": " Let's roll the intro"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 30.0,
+            "end": 40.0,
+            "text": " So guys, as you can see, I have already made a computer screen"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 40.0,
+            "end": 44.0,
+            "text": " And if you haven't even done a playlist access yet, then you can access it"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 44.0,
+            "end": 49.0,
+            "text": " The other thing I want to tell you is that you will go to the GitHub.com slash code"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 49.0,
+            "end": 53.0,
+            "text": " And you will get the Github repo of the SIGMA webda course"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 53.0,
+            "end": 56.0,
+            "text": " Now I have made all the videos of it and made a folder"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 56.0,
+            "end": 58.0,
+            "text": " And I have made a completely different folder"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 58.0,
+            "end": 61.0,
+            "text": " So you will get access from the source code"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 61.0,
+            "end": 63.0,
+            "text": " You will get the link in the description"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 63.0,
+            "end": 66.0,
+            "text": " And I will put the link in the description"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 66.0,
+            "end": 69.0,
+            "text": " Now we will make a basic website today"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 69.0,
+            "end": 71.0,
+            "text": " But it will be very important for us"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 71.0,
+            "end": 73.0,
+            "text": " Because it will be our first useful website"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 73.0,
+            "end": 76.0,
+            "text": " So I will not take time to take the SIGMA webda course"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 76.0,
+            "end": 79.0,
+            "text": " I will make a new folder in this folder"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 79.0,
+            "end": 82.0,
+            "text": " And I will keep the video for it because it is our fourth video"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 82.0,
+            "end": 84.0,
+            "text": " So I will make a video with the name of the folder"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 84.0,
+            "end": 88.0,
+            "text": " And I will click on the open with code to open the folder in our VS code"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 88.0,
+            "end": 91.0,
+            "text": " After doing this, I will do the same thing that we always do"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 91.0,
+            "end": 98.0,
+            "text": " Index.html, Main.css, Style.css and with that, script.js"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 98.0,
+            "end": 100.0,
+            "text": " We usually make these three files"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 100.0,
+            "end": 102.0,
+            "text": " If I write CSS, I will write here and write here"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 102.0,
+            "end": 106.0,
+            "text": " But for now, I will write some things here"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 106.0,
+            "end": 108.0,
+            "text": " I will write in the document"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 108.0,
+            "end": 110.0,
+            "text": " My bookmarks"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 110.0,
+            "end": 112.0,
+            "text": " I will write the code in the description"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 112.0,
+            "end": 114.0,
+            "text": " I will write the code in the description"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 114.0,
+            "end": 116.0,
+            "text": " So I will write all the titles"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 116.0,
+            "end": 118.0,
+            "text": " Now I will write H1"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 118.0,
+            "end": 120.0,
+            "text": " What happens with H1?"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 120.0,
+            "end": 122.0,
+            "text": " You can write the heading in your web page"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 122.0,
+            "end": 124.0,
+            "text": " We talked about basic structure"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 124.0,
+            "end": 126.0,
+            "text": " We said that it is HTML"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 126.0,
+            "end": 128.0,
+            "text": " HTML Lang is equal to EN"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 128.0,
+            "end": 130.0,
+            "text": " It is the value of the attribute of the language"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 130.0,
+            "end": 132.0,
+            "text": " In English, this is the search engine"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 132.0,
+            "end": 136.0,
+            "text": " Or if any of the link of this web page is in the description"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 136.0,
+            "end": 140.0,
+            "text": " You can parse the web page from the search engine"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 140.0,
+            "end": 144.0,
+            "text": " You can also find out that your web page is in English"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 144.0,
+            "end": 148.0,
+            "text": " Here is the header, which is in the metadata, which is title, which is in the description"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 148.0,
+            "end": 150.0,
+            "text": " The link of CSS is in the description"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 150.0,
+            "end": 152.0,
+            "text": " Body is in the main content"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 152.0,
+            "end": 156.0,
+            "text": " Now the tag is in the tag that is in the name of H1"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 156.0,
+            "end": 158.0,
+            "text": " And I will write the code in the description"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 158.0,
+            "end": 160.0,
+            "text": " If I write here, I will write the code in the description"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 160.0,
+            "end": 162.0,
+            "text": " So we will write H1 tags"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 162.0,
+            "end": 164.0,
+            "text": " And if I want to live here"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 164.0,
+            "end": 166.0,
+            "text": " I will click here"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 166.0,
+            "end": 168.0,
+            "text": " And after that I will do an open and browser"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 168.0,
+            "end": 170.0,
+            "text": " See this is showing my bookmarks in this way"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 170.0,
+            "end": 172.0,
+            "text": " Now why should we always use H1?"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 172.0,
+            "end": 174.0,
+            "text": " I directly wrote my bookmark"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 174.0,
+            "end": 176.0,
+            "text": " Because I will tell the browser"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 176.0,
+            "end": 178.0,
+            "text": " This is my heading and this is my first level heading"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 178.0,
+            "end": 182.0,
+            "text": " Now I will choose the second level heading in my bookmarks"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 182.0,
+            "end": 184.0,
+            "text": " I want to write a main bookmark and a secondary bookmark"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 184.0,
+            "end": 186.0,
+            "text": " So I will use H2"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 186.0,
+            "end": 188.0,
+            "text": " That is, the second level heading"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 188.0,
+            "end": 190.0,
+            "text": " So if you write it in your book, if you have a word use"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 190.0,
+            "end": 192.0,
+            "text": " Then you will know what H1H2 is"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 192.0,
+            "end": 194.0,
+            "text": " I will tell you the main level heading"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 194.0,
+            "end": 196.0,
+            "text": " And the second level heading"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 196.0,
+            "end": 198.0,
+            "text": " It is from H2"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 198.0,
+            "end": 200.0,
+            "text": " I will say the main bookmarks"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 200.0,
+            "end": 202.0,
+            "text": " And the secondary bookmarks"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 202.0,
+            "end": 204.0,
+            "text": " I will do something like this"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 204.0,
+            "end": 206.0,
+            "text": " And I will do something like this"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 206.0,
+            "end": 208.0,
+            "text": " I will do an alt shift"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 208.0,
+            "end": 210.0,
+            "text": " And I will do an alternate script"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 210.0,
+            "end": 212.0,
+            "text": " I will do a screen cast mode"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 212.0,
+            "end": 214.0,
+            "text": " So I have done an alternate script"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 214.0,
+            "end": 216.0,
+            "text": " And this is the replicate"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 216.0,
+            "end": 218.0,
+            "text": " This is the shortcut of the VS code"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 218.0,
+            "end": 220.0,
+            "text": " I want to tell you the shortcut of VS code"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 220.0,
+            "end": 222.0,
+            "text": " And when you click on it"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 222.0,
+            "end": 224.0,
+            "text": " The cursor will be there"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 224.0,
+            "end": 226.0,
+            "text": " Like I said, I will click on the next one"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 226.0,
+            "end": 227.6,
+            "text": " But if I click on the alt"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 227.6,
+            "end": 229.6,
+            "text": " If I click on it, then the cursor will be there"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 229.6,
+            "end": 231.6,
+            "text": " So if I want to do all the bookmarks"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 231.6,
+            "end": 233.6,
+            "text": " I will write in my bookmarks"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 233.6,
+            "end": 235.6,
+            "text": " I will write in my bookmarks"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 236.0,
+            "end": 238.0,
+            "text": " How can I write it in this way"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 238.0,
+            "end": 240.0,
+            "text": " I have clicked on it"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 240.0,
+            "end": 241.76,
+            "text": " Then I will click the Alt"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 241.76,
+            "end": 242.0,
+            "text": " And when I click the Alt"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 242.0,
+            "end": 244.0,
+            "text": " I will get multiple cuts"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 244.0,
+            "end": 246.0,
+            "text": " Then I will type whatever I want"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 246.0,
+            "end": 248.0,
+            "text": " That is multiple cuts"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 248.0,
+            "end": 251.0,
+            "text": " I will type the link in the description box."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 251.0,
+            "end": 253.0,
+            "text": " I will type the link in the description box."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 253.0,
+            "end": 257.0,
+            "text": " I will drop some messages here and you will see the update."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 257.0,
+            "end": 259.0,
+            "text": " This is my main heading. This is my H2."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 259.0,
+            "end": 262.0,
+            "text": " This is my H2 from H1 and H2 from H6."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 262.0,
+            "end": 264.0,
+            "text": " You can say that you have given a main heading."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 264.0,
+            "end": 266.0,
+            "text": " After the main heading, you have given a second heading."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 266.0,
+            "end": 269.0,
+            "text": " Then you have to give a new heading."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 269.0,
+            "end": 271.0,
+            "text": " And so on. You have to give a lot of sub-adding."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 271.0,
+            "end": 273.0,
+            "text": " You can give a new H6 to the heading."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 273.0,
+            "end": 275.0,
+            "text": " H6 more than enough."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 275.0,
+            "end": 277.0,
+            "text": " You can use H6 in HTML and H7."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 277.0,
+            "end": 279.0,
+            "text": " You will never need H7."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 279.0,
+            "end": 281.0,
+            "text": " You will never need H7 in your life."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 281.0,
+            "end": 284.0,
+            "text": " And if you study, you can use H6 for repeatedly."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 284.0,
+            "end": 286.0,
+            "text": " Because it is so small that H1,"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 286.0,
+            "end": 288.0,
+            "text": " H6 will be small one day."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 288.0,
+            "end": 290.0,
+            "text": " So small one will be small."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 290.0,
+            "end": 293.0,
+            "text": " Now I will type Alt Shift down."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 293.0,
+            "end": 294.0,
+            "text": " I will replicate it."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 294.0,
+            "end": 296.0,
+            "text": " And I will type Alt."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 296.0,
+            "end": 298.0,
+            "text": " This is all shortcuts."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 298.0,
+            "end": 300.0,
+            "text": " So that you guys have a lot of productivity."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 300.0,
+            "end": 302.0,
+            "text": " Now I have put two shortcuts here."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 302.0,
+            "end": 304.0,
+            "text": " I will type Backspace, H3."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 304.0,
+            "end": 308.0,
+            "text": " Then I will type Alt, H4."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 308.0,
+            "end": 312.0,
+            "text": " And I will type H5."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 312.0,
+            "end": 316.0,
+            "text": " Now I will type H6."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 316.0,
+            "end": 318.0,
+            "text": " So H6 is the same."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 318.0,
+            "end": 320.0,
+            "text": " Now I will write H1 using H1."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 320.0,
+            "end": 321.0,
+            "text": " So that you guys know."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 321.0,
+            "end": 326.0,
+            "text": " I will write H1 using H1 using H1."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 326.0,
+            "end": 331.0,
+            "text": " And now I will type H2, H3, H4, H5, H6."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 331.0,
+            "end": 333.0,
+            "text": " And you see something like this."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 333.0,
+            "end": 335.0,
+            "text": " So you will know that I have H1 like this."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 335.0,
+            "end": 336.0,
+            "text": " H2 like this."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 336.0,
+            "end": 339.0,
+            "text": " H3, H4, H5, H5, H6, H6."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 339.0,
+            "end": 341.0,
+            "text": " And what is the small thing?"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 341.0,
+            "end": 343.0,
+            "text": " It will end when H6 is ready."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 343.0,
+            "end": 345.0,
+            "text": " So H6 is more than enough."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 345.0,
+            "end": 348.0,
+            "text": " So I will show you a practical demonstration."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 348.0,
+            "end": 350.0,
+            "text": " I have told you that my HTML tutorial."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 350.0,
+            "end": 352.0,
+            "text": " I have given the main adding."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 352.0,
+            "end": 354.0,
+            "text": " Then I have given the word HTML."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 354.0,
+            "end": 356.0,
+            "text": " Then the features of HTML."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 356.0,
+            "end": 358.0,
+            "text": " I have given H1."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 358.0,
+            "end": 361.0,
+            "text": " I have given H2 in H3."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 361.0,
+            "end": 363.0,
+            "text": " I have given H3 in H2."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 363.0,
+            "end": 366.0,
+            "text": " I have given Y in H2."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 366.0,
+            "end": 368.0,
+            "text": " What is the main adding?"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 368.0,
+            "end": 369.0,
+            "text": " HTML introduction."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 369.0,
+            "end": 371.0,
+            "text": " And then this is all adding."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 371.0,
+            "end": 373.0,
+            "text": " I have given some exercise in this."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 373.0,
+            "end": 375.0,
+            "text": " I have used H3 in this."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 375.0,
+            "end": 377.0,
+            "text": " Then I have given H2 in H3."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 377.0,
+            "end": 380.0,
+            "text": " Because H1 in H2 is the same."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 380.0,
+            "end": 382.0,
+            "text": " H1 in H2 is H4, H5, H6."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 382.0,
+            "end": 384.0,
+            "text": " So I hope you guys understood."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 385.0,
+            "end": 387.0,
+            "text": "icide comments."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 387.0,
+            "end": 389.0,
+            "text": " So if it starts slow."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 389.0,
+            "end": 392.0,
+            "text": " I will make these courses as beginner."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 392.0,
+            "end": 394.0,
+            "text": " I will tell you in HTML."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 394.0,
+            "end": 396.0,
+            "text": " Then you guys got there."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 396.0,
+            "end": 398.0,
+            "text": " I will tell you that event."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 398.0,
+            "end": 400.0,
+            "text": " Then Java Skirt."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 400.0,
+            "end": 404.0,
+            "text": " I will keep Keep Going."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 404.0,
+            "end": 406.0,
+            "text": " That will be the same."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 406.0,
+            "end": 407.52,
+            "text": " What is the main adding?"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 407.52,
+            "end": 409.0,
+            "text": " bad note IS."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 409.0,
+            "end": 412.0,
+            "text": " Then I will take him to Mumbai right away."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 412.0,
+            "end": 416.0,
+            "text": " And then after that, it will go up to level."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 416.0,
+            "end": 419.0,
+            "text": " I told him that we will raise the bar like anything that is what I meant."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 419.0,
+            "end": 422.0,
+            "text": " So when we react, when we will do projects,"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 422.0,
+            "end": 426.0,
+            "text": " when we will make a mistake, then I will ask them to comment on that."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 426.0,
+            "end": 427.0,
+            "text": " You tell me what level is it."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 427.0,
+            "end": 429.0,
+            "text": " So don't talk about level."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 429.0,
+            "end": 430.0,
+            "text": " It will be difficult to get level."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 430.0,
+            "end": 431.0,
+            "text": " So this is the heading."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 431.0,
+            "end": 434.0,
+            "text": " I will keep the headings in which I want to keep them."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 434.0,
+            "end": 436.0,
+            "text": " Now if we want to write a paragraph,"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 436.0,
+            "end": 438.0,
+            "text": " you can use P tag."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 438.0,
+            "end": 440.0,
+            "text": " P enter is going to be a paragraph."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 440.0,
+            "end": 442.0,
+            "text": " Now I will tell you a short trick."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 442.0,
+            "end": 446.0,
+            "text": " If you want to play a paragraph on the VS code, what will you do?"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 446.0,
+            "end": 450.0,
+            "text": " You write here, I mean I wrote the lawm 23."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 450.0,
+            "end": 452.0,
+            "text": " And here you see, the M at abbreviation is here."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 452.0,
+            "end": 454.0,
+            "text": " I will give 23 words to the lawm 23."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 454.0,
+            "end": 457.0,
+            "text": " You can trap the word on the view here."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 457.0,
+            "end": 459.0,
+            "text": " So you will not get the horizontal straw bar."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 459.0,
+            "end": 460.0,
+            "text": " So you can trap the view."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 460.0,
+            "end": 463.0,
+            "text": " Now here you see, the lawm epsilon dollar set is here."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 463.0,
+            "end": 465.0,
+            "text": " This is a dummy text."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 465.0,
+            "end": 466.0,
+            "text": " Why do we want dummy text?"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 466.0,
+            "end": 468.0,
+            "text": " Because we are making template."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 468.0,
+            "end": 471.0,
+            "text": " And we have to fill the template with something."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 471.0,
+            "end": 476.0,
+            "text": " We have to make a website that shows the OEO rooms."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 476.0,
+            "end": 480.0,
+            "text": " Now OEO becomes a member, OEO for business."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 480.0,
+            "end": 482.0,
+            "text": " I don't want to write here."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 482.0,
+            "end": 484.0,
+            "text": " I wrote the lawm here."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 484.0,
+            "end": 485.0,
+            "text": " I want to write something here."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 485.0,
+            "end": 487.0,
+            "text": " I write 7 words with the lawm 7."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 487.0,
+            "end": 488.0,
+            "text": " I will write the lawm 7."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 488.0,
+            "end": 490.0,
+            "text": " I will give the OEO to the people."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 490.0,
+            "end": 491.0,
+            "text": " They will write it."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 491.0,
+            "end": 494.0,
+            "text": " So you will use the placeholder in fill."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 494.0,
+            "end": 497.0,
+            "text": " My plan is that we will also make the website loans."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 497.0,
+            "end": 500.0,
+            "text": " So you will know how to do it."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 500.0,
+            "end": 502.0,
+            "text": " This is also a popular website."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 502.0,
+            "end": 505.0,
+            "text": " If you use the services, you must write in the comment section."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 505.0,
+            "end": 508.0,
+            "text": " Now we will see the next thing."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 508.0,
+            "end": 510.0,
+            "text": " Paragraph is here."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 510.0,
+            "end": 512.0,
+            "text": " You have to style it."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 512.0,
+            "end": 514.0,
+            "text": " All these things are made through CSS."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 514.0,
+            "end": 516.0,
+            "text": " Paragraph, you can see here,"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 516.0,
+            "end": 518.0,
+            "text": " I wrote the lawm 23."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 518.0,
+            "end": 520.0,
+            "text": " I will enter here."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 520.0,
+            "end": 522.0,
+            "text": " If I will write the lawm 10."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 522.0,
+            "end": 524.0,
+            "text": " I will write 100."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 524.0,
+            "end": 526.0,
+            "text": " If I want the lawm 100."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 526.0,
+            "end": 528.0,
+            "text": " I can do that."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 528.0,
+            "end": 530.0,
+            "text": " This lawm value is very big."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 530.0,
+            "end": 532.0,
+            "text": " You will enjoy it."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 532.0,
+            "end": 534.0,
+            "text": " Whenever we will make the website loans,"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 534.0,
+            "end": 536.0,
+            "text": " I will make Amazon.in."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 536.0,
+            "end": 538.0,
+            "text": " I will make Amazon.in."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 538.0,
+            "end": 540.0,
+            "text": " I have to write something here."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 540.0,
+            "end": 543.0,
+            "text": " I will write 3 words here."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 543.0,
+            "end": 544.0,
+            "text": " I will write the lawm 3."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 544.0,
+            "end": 546.0,
+            "text": " I will not think about the makeup products."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 546.0,
+            "end": 547.0,
+            "text": " I will write the lawm 4."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 547.0,
+            "end": 548.0,
+            "text": " I will write the lawm 3."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 548.0,
+            "end": 549.0,
+            "text": " I will write the lawm 2."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 549.0,
+            "end": 551.0,
+            "text": " I will make the template and then"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 551.0,
+            "end": 553.0,
+            "text": " I will write everything in my database."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 553.0,
+            "end": 557.0,
+            "text": " I will bring my index time."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 557.0,
+            "end": 559.0,
+            "text": " Many people asked me,"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 559.0,
+            "end": 561.0,
+            "text": " what is the job ready?"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 561.0,
+            "end": 563.0,
+            "text": " I will make it in the future."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 563.0,
+            "end": 565.0,
+            "text": " I will make it in the future."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 565.0,
+            "end": 567.0,
+            "text": " I will make it in the future."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 567.0,
+            "end": 569.0,
+            "text": " I will make it in the future."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 569.0,
+            "end": 571.0,
+            "text": " I will talk about the attributes of this course."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 571.0,
+            "end": 573.0,
+            "text": " These attributes are in the HTML."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 573.0,
+            "end": 575.0,
+            "text": " I used the tag in HTML."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 575.0,
+            "end": 577.0,
+            "text": " The tag is in the language attribute."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 577.0,
+            "end": 579.0,
+            "text": " We did not use the attribute in the body."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 579.0,
+            "end": 581.0,
+            "text": " We did not use the attribute in the HTML."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 581.0,
+            "end": 586.4,
+            "text": " I can use the源etrand Tර"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 586.4,
+            "end": 587.52,
+            "text": "但 RETRONTE also i."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 587.52,
+            "end": 591.2,
+            "text": " It can be used in objects and"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 591.2,
+            "end": 594.7,
+            "text": " INLINE SS coping may work."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 594.7,
+            "end": 597.5,
+            "text": "觀 T bulunye together in preferences will work."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 597.5,
+            "end": 600.5,
+            "text": " This understand the text and script."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 600.5,
+            "end": 603.0,
+            "text": " If the text should work."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 603.0,
+            "end": 604.5,
+            "text": " If the text should work."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 604.5,
+            "end": 606.5,
+            "text": " We will be ready in depth."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 606.5,
+            "end": 610.5,
+            "text": " Please Subscribe to this channel and press theentar E lifetime weeks to Live from less than the rest of this video."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 610.5,
+            "end": 613.5,
+            "text": " This color is already looking good. So I can also apply this style in line."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 613.5,
+            "end": 617.5,
+            "text": " But when you are doing the same in the industry, we use both in line styles."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 617.5,
+            "end": 620.5,
+            "text": " Because maintainability is reduced, and reusability is reduced."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 620.5,
+            "end": 623.5,
+            "text": " So we want to shift a small bundle on the browser."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 623.5,
+            "end": 626.5,
+            "text": " And the website is more optimized."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 626.5,
+            "end": 629.5,
+            "text": " So we avoid all these things. But in line, there is a style tag."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 629.5,
+            "end": 632.5,
+            "text": " But here, the style is a attribute."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 632.5,
+            "end": 634.5,
+            "text": " It is a tag. It is a petacke attribute style."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 634.5,
+            "end": 637.5,
+            "text": " Through which we can style this element."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 637.5,
+            "end": 639.5,
+            "text": " We will also learn about the attributes."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 639.5,
+            "end": 643.5,
+            "text": " Attributes are basically an enhancement functionality."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 643.5,
+            "end": 646.5,
+            "text": " This is the reason we have given a style to this paragraph."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 646.5,
+            "end": 648.5,
+            "text": " Which was the background color."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 648.5,
+            "end": 652.5,
+            "text": " For this background color, we used the style attribute."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 652.5,
+            "end": 659.5,
+            "text": " So to give properties, we use the tag in this way."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 659.5,
+            "end": 661.5,
+            "text": " As if we are talking about the link."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 661.5,
+            "end": 665.5,
+            "text": " We talked about the link of the link, the link of the link of the attribute."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 665.5,
+            "end": 666.5,
+            "text": " It is an attribute."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 666.5,
+            "end": 668.5,
+            "text": " So what we can do with this attribute."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 668.5,
+            "end": 674.5,
+            "text": " We can use this style sheet to add the background color."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 674.5,
+            "end": 676.5,
+            "text": " I am going to put it here."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 676.5,
+            "end": 679.5,
+            "text": " Okay, what we need in the body is the background color."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 679.5,
+            "end": 681.5,
+            "text": " And don't take it's tension."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 681.5,
+            "end": 683.5,
+            "text": " It is not going to be the tension."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 683.5,
+            "end": 684.5,
+            "text": " Because CSS will be told."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 684.5,
+            "end": 686.5,
+            "text": " But I am telling you that I am going to do hot pink."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 686.5,
+            "end": 687.5,
+            "text": " I am going to do this."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 687.5,
+            "end": 689.5,
+            "text": " Let's listen to the VSCode."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 689.5,
+            "end": 691.5,
+            "text": " This is an Inja tag."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 691.5,
+            "end": 692.5,
+            "text": " It is very low."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 692.5,
+            "end": 693.5,
+            "text": " Over-Grow mouse."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 693.5,
+            "end": 696.5,
+            "text": " And you can choose the color you want from this way."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 696.5,
+            "end": 697.5,
+            "text": " From this side."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 697.5,
+            "end": 699.5,
+            "text": " I will leave it like this."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 699.5,
+            "end": 703.5,
+            "text": " And if you see here, the background color of my body is this."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 703.5,
+            "end": 705.5,
+            "text": " How to write in the Inja tag."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 705.5,
+            "end": 706.5,
+            "text": " I am feeling very different."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 706.5,
+            "end": 707.5,
+            "text": " Okay."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 707.5,
+            "end": 710.5,
+            "text": " Now we have come back in index.html."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 710.5,
+            "end": 711.5,
+            "text": " I want to hit it."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 711.5,
+            "end": 712.5,
+            "text": " I will comment on this."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 712.5,
+            "end": 714.5,
+            "text": " This will not be the style sheet."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 714.5,
+            "end": 715.5,
+            "text": " Which is very natural."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 715.5,
+            "end": 717.5,
+            "text": " The background color was going from this style sheet."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 717.5,
+            "end": 718.5,
+            "text": " It was going to be hot."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 718.5,
+            "end": 720.5,
+            "text": " This background color was coming from the CSS."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 720.5,
+            "end": 721.5,
+            "text": " So this is not hot."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 721.5,
+            "end": 722.5,
+            "text": " Which is very natural."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 722.5,
+            "end": 725.5,
+            "text": " I have made this style as well as the background color."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 725.5,
+            "end": 728.5,
+            "text": " I have made this style as well as the background color."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 728.5,
+            "end": 731.5,
+            "text": " Now we are going to make a bookmark manager."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 731.5,
+            "end": 733.5,
+            "text": " BookmarkManager.html."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 733.5,
+            "end": 735.5,
+            "text": " I am making a different file."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 735.5,
+            "end": 739.5,
+            "text": " I am going to make a useful bookmark manager."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 739.5,
+            "end": 742.5,
+            "text": " I am going to write a bookmark manager."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 742.5,
+            "end": 745.5,
+            "text": " BookmarkManager."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 745.5,
+            "end": 749.5,
+            "text": " Now you guys are wondering why is this bookmark manager making this in Chrome?"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 749.5,
+            "end": 750.5,
+            "text": " This is our hand."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 750.5,
+            "end": 752.5,
+            "text": " This is our child."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 752.5,
+            "end": 753.5,
+            "text": " I have made this."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 753.5,
+            "end": 755.5,
+            "text": " So you have to show this first."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 755.5,
+            "end": 758.5,
+            "text": " Because this is your own software."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 758.5,
+            "end": 759.5,
+            "text": " Someone has created a software."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 759.5,
+            "end": 761.5,
+            "text": " You have created a software."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 761.5,
+            "end": 762.5,
+            "text": " You have created a software."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 762.5,
+            "end": 765.5,
+            "text": " Now you guys can see the bookmark manager."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 765.5,
+            "end": 768.5,
+            "text": " I am going to write an H1 and an H1."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 768.5,
+            "end": 770.5,
+            "text": " I am going to write an H1 and an H1."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 770.5,
+            "end": 773.5,
+            "text": " Now I am going to write an H2."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 773.5,
+            "end": 776.5,
+            "text": " I am going to write an H2 and an H2."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 776.5,
+            "end": 778.5,
+            "text": " I am going to write an H2 and an H2."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 778.5,
+            "end": 782.5,
+            "text": " In fact, I will show you all the shift buttons in this box."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 782.5,
+            "end": 783.5,
+            "text": " I will write here."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 783.5,
+            "end": 785.5,
+            "text": " Secondary bookmarks."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 785.5,
+            "end": 786.5,
+            "text": " So what will happen?"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 786.5,
+            "end": 787.5,
+            "text": " I can write here in the second bookmarks."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 787.5,
+            "end": 790.5,
+            "text": " Now I will write in paragraph 1, Google."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 790.5,
+            "end": 792.5,
+            "text": " I will write like this."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 792.5,
+            "end": 793.5,
+            "text": " I will write it like this."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 793.5,
+            "end": 796.5,
+            "text": " I will write it in the videos I will show you."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 796.5,
+            "end": 798.5,
+            "text": " How to use this list."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 798.5,
+            "end": 800.5,
+            "text": " Now, you can use Google."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 800.5,
+            "end": 803.5,
+            "text": " I will write this in Google."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 803.5,
+            "end": 806.5,
+            "text": " Open Google and I will use anchor."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 806.5,
+            "end": 809.5,
+            "text": " I will enter in A, A is a mandatory attribute."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 809.5,
+            "end": 812.5,
+            "text": " HRF means click on the link."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 812.5,
+            "end": 814.5,
+            "text": " I will write HRF is equal to."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 814.5,
+            "end": 817.5,
+            "text": " HTTPS colon double slash www.google.com."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 817.5,
+            "end": 820.5,
+            "text": " You can click on the open google."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 820.5,
+            "end": 823.5,
+            "text": " I will cut this open google and put it here."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 823.5,
+            "end": 825.5,
+            "text": " The content stack will be like this."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 825.5,
+            "end": 827.5,
+            "text": " You can see here."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 827.5,
+            "end": 829.5,
+            "text": " This is HRF is equal to EIA open google."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 829.5,
+            "end": 832.5,
+            "text": " We will make the link in anchor tag."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 832.5,
+            "end": 834.5,
+            "text": " You can see the links in the link."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 834.5,
+            "end": 836.5,
+            "text": " You can see here."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 836.5,
+            "end": 840.5,
+            "text": " I will go to bookmarkmanager.html."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 840.5,
+            "end": 843.5,
+            "text": " You can see here."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 843.5,
+            "end": 845.5,
+            "text": " You can see all the books."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 845.5,
+            "end": 847.5,
+            "text": " I will click on google."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 847.5,
+            "end": 848.5,
+            "text": " You can see."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 848.5,
+            "end": 850.5,
+            "text": " You noticed that when I did not click on it,"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 850.5,
+            "end": 851.5,
+            "text": " it was blue."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 851.5,
+            "end": 852.5,
+            "text": " I have visited it."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 852.5,
+            "end": 853.5,
+            "text": " It changed."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 853.5,
+            "end": 855.5,
+            "text": " It changed when you visit it."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 855.5,
+            "end": 859.5,
+            "text": " I have already found out that I have visited it."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 859.5,
+            "end": 861.5,
+            "text": " I will tell you one more thing."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 861.5,
+            "end": 864.5,
+            "text": " If you want to open a new tab."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 864.5,
+            "end": 866.5,
+            "text": " I am clicking it on it."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 866.5,
+            "end": 869.5,
+            "text": " If you want to open a new tab,"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 869.5,
+            "end": 872.5,
+            "text": " you can use it as a mouse."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 872.5,
+            "end": 875.5,
+            "text": " You can click it."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 875.5,
+            "end": 877.5,
+            "text": " I will tell you in another way."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 877.5,
+            "end": 880.5,
+            "text": " If you want to use a new tab,"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 880.5,
+            "end": 882.5,
+            "text": " you can use it as an attribute."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 882.5,
+            "end": 884.5,
+            "text": " You can write here."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 884.5,
+            "end": 886.5,
+            "text": " Target is equal to underscore blank."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 886.5,
+            "end": 889.5,
+            "text": " You can use 2 enter mark."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 889.5,
+            "end": 891.5,
+            "text": " You can write in note pad."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 891.5,
+            "end": 893.5,
+            "text": " You can write in a more sophisticated editor."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 893.5,
+            "end": 895.5,
+            "text": " You can write in quality."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 895.5,
+            "end": 897.5,
+            "text": " You can write in free."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 897.5,
+            "end": 899.5,
+            "text": " You can use it as a quality editor."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 899.5,
+            "end": 902.5,
+            "text": " Target is equal to underscore blank."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 902.5,
+            "end": 904.5,
+            "text": " You can type it as a bit."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 904.5,
+            "end": 906.5,
+            "text": " If you write in any way,"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 906.5,
+            "end": 907.5,
+            "text": " I will click on it."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 907.5,
+            "end": 909.5,
+            "text": " I am clicking on mouse."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 909.5,
+            "end": 910.5,
+            "text": " I am clicking on it."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 910.5,
+            "end": 912.5,
+            "text": " I will click on the new tab."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 912.5,
+            "end": 914.5,
+            "text": " I will open it in my new tab."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 914.5,
+            "end": 916.5,
+            "text": " I can open it like this."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 916.5,
+            "end": 918.5,
+            "text": " I have written a simple open google."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 918.5,
+            "end": 922.5,
+            "text": " I will open my graph and"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 922.5,
+            "end": 926.5,
+            "text": " I will say to you how to turn it off."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 926.5,
+            "end": 929.5,
+            "text": " You can put it on your openly liked website."
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 929.5,
+            "end": 932.5,
+            "text": " I am going to open facebook and"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 932.5,
+            "end": 936.5,
+            "text": " you can see www.facebook.com"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 936.5,
+            "end": 940.5,
+            "text": " I am going to write Come and go to app,"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 940.5,
+            "end": 942.5,
+            "text": " twitter.com"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1002.5,
+            "end": 1004.5,
+            "text": " 2nd bookmarks"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1004.5,
+            "end": 1006.5,
+            "text": " 2nd bookmarks"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1006.5,
+            "end": 1008.5,
+            "text": " 2nd bookmarks"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1008.5,
+            "end": 1010.5,
+            "text": " You can visit"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1010.5,
+            "end": 1012.5,
+            "text": " Follow wikipedia.com"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1012.5,
+            "end": 1014.5,
+            "text": " and follow"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1014.5,
+            "end": 1016.5,
+            "text": " Stack Overflow.com"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1016.5,
+            "end": 1018.5,
+            "text": " Stack Overflow"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1018.5,
+            "end": 1020.5,
+            "text": " capital"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1020.5,
+            "end": 1022.5,
+            "text": " You can see"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1022.5,
+            "end": 1024.5,
+            "text": " your wikipedia and stack overflow"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1024.5,
+            "end": 1026.5,
+            "text": " You can make a bookmark manager"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1026.5,
+            "end": 1028.5,
+            "text": " and make a better manager"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1028.5,
+            "end": 1030.5,
+            "text": " If you learn how to style CSS"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1030.5,
+            "end": 1032.5,
+            "text": " you can see"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1032.5,
+            "end": 1034.5,
+            "text": " this is very important"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1034.5,
+            "end": 1036.5,
+            "text": " we will talk about how to style CSS"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1036.5,
+            "end": 1038.5,
+            "text": " to style CSS"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1038.5,
+            "end": 1040.5,
+            "text": " You can see"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1040.5,
+            "end": 1042.5,
+            "text": " how to style CSS"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1042.5,
+            "end": 1044.5,
+            "text": " You can see"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1044.5,
+            "end": 1046.5,
+            "text": " how to style CSS"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1046.5,
+            "end": 1048.5,
+            "text": " You can see"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1048.5,
+            "end": 1050.5,
+            "text": " how to style CSS"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1050.5,
+            "end": 1052.5,
+            "text": " You can see"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1052.5,
+            "end": 1054.5,
+            "text": " how to style CSS"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1054.5,
+            "end": 1056.5,
+            "text": " You can make a bookmark manager"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1056.5,
+            "end": 1058.5,
+            "text": " You can use it"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1058.5,
+            "end": 1060.5,
+            "text": " out of money"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1060.5,
+            "end": 1062.5,
+            "text": " And most albums"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1062.5,
+            "end": 1064.82,
+            "text": " You can also open these"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1064.82,
+            "end": 1068.02,
+            "text": " become double-coded"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1068.02,
+            "end": 1070.5,
+            "text": " Lastly, to develop"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1070.5,
+            "end": 1072.5,
+            "text": " You need to comments"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1072.5,
+            "end": 1074.5,
+            "text": " People should listen"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1074.5,
+            "end": 1076.5,
+            "text": " and open out"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1076.5,
+            "end": 1078.5,
+            "text": " Google Chrome"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1078.5,
+            "end": 1080.5,
+            "text": " or Google Chrome"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1080.5,
+            "end": 1084.5,
+            "text": " Zoom in"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1084.5,
+            "end": 1086.5,
+            "text": " I hope you guys like this"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1086.5,
+            "end": 1090.5,
+            "text": " I like the request of you all, today 4 videos are complete"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1090.5,
+            "end": 1094.5,
+            "text": " If you like any code that you share with your friends"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1094.5,
+            "end": 1098.5,
+            "text": " I know you will share it, but if you do, then it is very important to me"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1098.5,
+            "end": 1101.5,
+            "text": " I will try to get more codes like this"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1101.5,
+            "end": 1105.5,
+            "text": " Many people are saying that how are you going to make a code?"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1105.5,
+            "end": 1108.5,
+            "text": " I will find the ways to make more money"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1108.5,
+            "end": 1113.5,
+            "text": " But the thing is that I am going to mark this code, I am going to make a big code with the development of this code"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1113.5,
+            "end": 1117.5,
+            "text": " I will put everything in it and you will get less time to learn more"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1117.5,
+            "end": 1121.5,
+            "text": " I have been very late to learn a lot of late texts, I had been very late to launch all the companies"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1121.5,
+            "end": 1125.5,
+            "text": " I have been late to launch all the companies, I have been late to launch all the companies"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1125.5,
+            "end": 1129.5,
+            "text": " I have been saying that I am going to launch this code, why are you doing this? You will regret your decision"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1129.5,
+            "end": 1133.5,
+            "text": " I will not regret my decision, I will make a lot of money"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1133.5,
+            "end": 1137.5,
+            "text": " I will also teach you how to make a lot of money"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1137.5,
+            "end": 1141.5,
+            "text": " How can you earn money through web development?"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1141.5,
+            "end": 1147.5,
+            "text": " That said, I will put the description in the description, you can get the code from the repository"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1147.5,
+            "end": 1151.5,
+            "text": " Thank you so much for watching this video, and I will see you next time"
+        },
+        {
+            "number": "videoplayback (1) - Copy.mp4",
+            "title": "videoplayback (1) - Copy",
+            "start": 1171.5,
+            "end": 1175.5,
+            "text": " Thank you so much for watching this video, I will see you next time, bye bye"
+        }
+    ],
+    "text": " In today's video, I will tell you about the settings and paragraphs I will tell you about the anchor text If you have found this course awesome, then like this video Please like and share this video with your friends In this video, we will make a small project Which will be a bookmark website This bookmark will help you to get all your favorite websites And you will be able to use it in actual use So let's start quickly In the comment section, click the SIGMA BATCH OP Let's roll the intro So guys, as you can see, I have already made a computer screen And if you haven't even done a playlist access yet, then you can access it The other thing I want to tell you is that you will go to the GitHub.com slash code And you will get the Github repo of the SIGMA webda course Now I have made all the videos of it and made a folder And I have made a completely different folder So you will get access from the source code You will get the link in the description And I will put the link in the description Now we will make a basic website today But it will be very important for us Because it will be our first useful website So I will not take time to take the SIGMA webda course I will make a new folder in this folder And I will keep the video for it because it is our fourth video So I will make a video with the name of the folder And I will click on the open with code to open the folder in our VS code After doing this, I will do the same thing that we always do Index.html, Main.css, Style.css and with that, script.js We usually make these three files If I write CSS, I will write here and write here But for now, I will write some things here I will write in the document My bookmarks I will write the code in the description I will write the code in the description So I will write all the titles Now I will write H1 What happens with H1? You can write the heading in your web page We talked about basic structure We said that it is HTML HTML Lang is equal to EN It is the value of the attribute of the language In English, this is the search engine Or if any of the link of this web page is in the description You can parse the web page from the search engine You can also find out that your web page is in English Here is the header, which is in the metadata, which is title, which is in the description The link of CSS is in the description Body is in the main content Now the tag is in the tag that is in the name of H1 And I will write the code in the description If I write here, I will write the code in the description So we will write H1 tags And if I want to live here I will click here And after that I will do an open and browser See this is showing my bookmarks in this way Now why should we always use H1? I directly wrote my bookmark Because I will tell the browser This is my heading and this is my first level heading Now I will choose the second level heading in my bookmarks I want to write a main bookmark and a secondary bookmark So I will use H2 That is, the second level heading So if you write it in your book, if you have a word use Then you will know what H1H2 is I will tell you the main level heading And the second level heading It is from H2 I will say the main bookmarks And the secondary bookmarks I will do something like this And I will do something like this I will do an alt shift And I will do an alternate script I will do a screen cast mode So I have done an alternate script And this is the replicate This is the shortcut of the VS code I want to tell you the shortcut of VS code And when you click on it The cursor will be there Like I said, I will click on the next one But if I click on the alt If I click on it, then the cursor will be there So if I want to do all the bookmarks I will write in my bookmarks I will write in my bookmarks How can I write it in this way I have clicked on it Then I will click the Alt And when I click the Alt I will get multiple cuts Then I will type whatever I want That is multiple cuts I will type the link in the description box. I will type the link in the description box. I will drop some messages here and you will see the update. This is my main heading. This is my H2. This is my H2 from H1 and H2 from H6. You can say that you have given a main heading. After the main heading, you have given a second heading. Then you have to give a new heading. And so on. You have to give a lot of sub-adding. You can give a new H6 to the heading. H6 more than enough. You can use H6 in HTML and H7. You will never need H7. You will never need H7 in your life. And if you study, you can use H6 for repeatedly. Because it is so small that H1, H6 will be small one day. So small one will be small. Now I will type Alt Shift down. I will replicate it. And I will type Alt. This is all shortcuts. So that you guys have a lot of productivity. Now I have put two shortcuts here. I will type Backspace, H3. Then I will type Alt, H4. And I will type H5. Now I will type H6. So H6 is the same. Now I will write H1 using H1. So that you guys know. I will write H1 using H1 using H1. And now I will type H2, H3, H4, H5, H6. And you see something like this. So you will know that I have H1 like this. H2 like this. H3, H4, H5, H5, H6, H6. And what is the small thing? It will end when H6 is ready. So H6 is more than enough. So I will show you a practical demonstration. I have told you that my HTML tutorial. I have given the main adding. Then I have given the word HTML. Then the features of HTML. I have given H1. I have given H2 in H3. I have given H3 in H2. I have given Y in H2. What is the main adding? HTML introduction. And then this is all adding. I have given some exercise in this. I have used H3 in this. Then I have given H2 in H3. Because H1 in H2 is the same. H1 in H2 is H4, H5, H6. So I hope you guys understood.icide comments. So if it starts slow. I will make these courses as beginner. I will tell you in HTML. Then you guys got there. I will tell you that event. Then Java Skirt. I will keep Keep Going. That will be the same. What is the main adding? bad note IS. Then I will take him to Mumbai right away. And then after that, it will go up to level. I told him that we will raise the bar like anything that is what I meant. So when we react, when we will do projects, when we will make a mistake, then I will ask them to comment on that. You tell me what level is it. So don't talk about level. It will be difficult to get level. So this is the heading. I will keep the headings in which I want to keep them. Now if we want to write a paragraph, you can use P tag. P enter is going to be a paragraph. Now I will tell you a short trick. If you want to play a paragraph on the VS code, what will you do? You write here, I mean I wrote the lawm 23. And here you see, the M at abbreviation is here. I will give 23 words to the lawm 23. You can trap the word on the view here. So you will not get the horizontal straw bar. So you can trap the view. Now here you see, the lawm epsilon dollar set is here. This is a dummy text. Why do we want dummy text? Because we are making template. And we have to fill the template with something. We have to make a website that shows the OEO rooms. Now OEO becomes a member, OEO for business. I don't want to write here. I wrote the lawm here. I want to write something here. I write 7 words with the lawm 7. I will write the lawm 7. I will give the OEO to the people. They will write it. So you will use the placeholder in fill. My plan is that we will also make the website loans. So you will know how to do it. This is also a popular website. If you use the services, you must write in the comment section. Now we will see the next thing. Paragraph is here. You have to style it. All these things are made through CSS. Paragraph, you can see here, I wrote the lawm 23. I will enter here. If I will write the lawm 10. I will write 100. If I want the lawm 100. I can do that. This lawm value is very big. You will enjoy it. Whenever we will make the website loans, I will make Amazon.in. I will make Amazon.in. I have to write something here. I will write 3 words here. I will write the lawm 3. I will not think about the makeup products. I will write the lawm 4. I will write the lawm 3. I will write the lawm 2. I will make the template and then I will write everything in my database. I will bring my index time. Many people asked me, what is the job ready? I will make it in the future. I will make it in the future. I will make it in the future. I will make it in the future. I will talk about the attributes of this course. These attributes are in the HTML. I used the tag in HTML. The tag is in the language attribute. We did not use the attribute in the body. We did not use the attribute in the HTML. I can use the源etrand Tර但 RETRONTE also i. It can be used in objects and INLINE SS coping may work.觀 T bulunye together in preferences will work. This understand the text and script. If the text should work. If the text should work. We will be ready in depth. Please Subscribe to this channel and press theentar E lifetime weeks to Live from less than the rest of this video. This color is already looking good. So I can also apply this style in line. But when you are doing the same in the industry, we use both in line styles. Because maintainability is reduced, and reusability is reduced. So we want to shift a small bundle on the browser. And the website is more optimized. So we avoid all these things. But in line, there is a style tag. But here, the style is a attribute. It is a tag. It is a petacke attribute style. Through which we can style this element. We will also learn about the attributes. Attributes are basically an enhancement functionality. This is the reason we have given a style to this paragraph. Which was the background color. For this background color, we used the style attribute. So to give properties, we use the tag in this way. As if we are talking about the link. We talked about the link of the link, the link of the link of the attribute. It is an attribute. So what we can do with this attribute. We can use this style sheet to add the background color. I am going to put it here. Okay, what we need in the body is the background color. And don't take it's tension. It is not going to be the tension. Because CSS will be told. But I am telling you that I am going to do hot pink. I am going to do this. Let's listen to the VSCode. This is an Inja tag. It is very low. Over-Grow mouse. And you can choose the color you want from this way. From this side. I will leave it like this. And if you see here, the background color of my body is this. How to write in the Inja tag. I am feeling very different. Okay. Now we have come back in index.html. I want to hit it. I will comment on this. This will not be the style sheet. Which is very natural. The background color was going from this style sheet. It was going to be hot. This background color was coming from the CSS. So this is not hot. Which is very natural. I have made this style as well as the background color. I have made this style as well as the background color. Now we are going to make a bookmark manager. BookmarkManager.html. I am making a different file. I am going to make a useful bookmark manager. I am going to write a bookmark manager. BookmarkManager. Now you guys are wondering why is this bookmark manager making this in Chrome? This is our hand. This is our child. I have made this. So you have to show this first. Because this is your own software. Someone has created a software. You have created a software. You have created a software. Now you guys can see the bookmark manager. I am going to write an H1 and an H1. I am going to write an H1 and an H1. Now I am going to write an H2. I am going to write an H2 and an H2. I am going to write an H2 and an H2. In fact, I will show you all the shift buttons in this box. I will write here. Secondary bookmarks. So what will happen? I can write here in the second bookmarks. Now I will write in paragraph 1, Google. I will write like this. I will write it like this. I will write it in the videos I will show you. How to use this list. Now, you can use Google. I will write this in Google. Open Google and I will use anchor. I will enter in A, A is a mandatory attribute. HRF means click on the link. I will write HRF is equal to. HTTPS colon double slash www.google.com. You can click on the open google. I will cut this open google and put it here. The content stack will be like this. You can see here. This is HRF is equal to EIA open google. We will make the link in anchor tag. You can see the links in the link. You can see here. I will go to bookmarkmanager.html. You can see here. You can see all the books. I will click on google. You can see. You noticed that when I did not click on it, it was blue. I have visited it. It changed. It changed when you visit it. I have already found out that I have visited it. I will tell you one more thing. If you want to open a new tab. I am clicking it on it. If you want to open a new tab, you can use it as a mouse. You can click it. I will tell you in another way. If you want to use a new tab, you can use it as an attribute. You can write here. Target is equal to underscore blank. You can use 2 enter mark. You can write in note pad. You can write in a more sophisticated editor. You can write in quality. You can write in free. You can use it as a quality editor. Target is equal to underscore blank. You can type it as a bit. If you write in any way, I will click on it. I am clicking on mouse. I am clicking on it. I will click on the new tab. I will open it in my new tab. I can open it like this. I have written a simple open google. I will open my graph and I will say to you how to turn it off. You can put it on your openly liked website. I am going to open facebook and you can see www.facebook.com I am going to write Come and go to app, twitter.com 2nd bookmarks 2nd bookmarks 2nd bookmarks You can visit Follow wikipedia.com and follow Stack Overflow.com Stack Overflow capital You can see your wikipedia and stack overflow You can make a bookmark manager and make a better manager If you learn how to style CSS you can see this is very important we will talk about how to style CSS to style CSS You can see how to style CSS You can see how to style CSS You can see how to style CSS You can see how to style CSS You can make a bookmark manager You can use it out of money And most albums You can also open these become double-coded Lastly, to develop You need to comments People should listen and open out Google Chrome or Google Chrome Zoom in I hope you guys like this I like the request of you all, today 4 videos are complete If you like any code that you share with your friends I know you will share it, but if you do, then it is very important to me I will try to get more codes like this Many people are saying that how are you going to make a code? I will find the ways to make more money But the thing is that I am going to mark this code, I am going to make a big code with the development of this code I will put everything in it and you will get less time to learn more I have been very late to learn a lot of late texts, I had been very late to launch all the companies I have been late to launch all the companies, I have been late to launch all the companies I have been saying that I am going to launch this code, why are you doing this? You will regret your decision I will not regret my decision, I will make a lot of money I will also teach you how to make a lot of money How can you earn money through web development? That said, I will put the description in the description, you can get the code from the repository Thank you so much for watching this video, and I will see you next time Thank you so much for watching this video, I will see you next time, bye bye"
+}

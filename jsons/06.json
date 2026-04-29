@@ -1,0 +1,2420 @@
+{
+    "chunks": [
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 0.0,
+            "end": 5.64,
+            "text": " Today's video we will go to audio, video and media elements such as KSTML"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 5.64,
+            "end": 10.58,
+            "text": " We saw in our very first video that we can embed videos inside the HTML"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 10.58,
+            "end": 13.38,
+            "text": " Today I will tell you how to auto play KSTML"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 13.38,
+            "end": 19.88,
+            "text": " How to use mutated video and how to enable and disable the control of the video"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 19.88,
+            "end": 22.6,
+            "text": " Along with that, we will also see about the audio closely"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 22.6,
+            "end": 25.54,
+            "text": " How to show the video in the video"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 25.54,
+            "end": 27.54,
+            "text": " Like this video and subscribe to our channel"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 27.54,
+            "end": 29.54,
+            "text": " And also like this video and subscribe to our channel"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 29.54,
+            "end": 31.54,
+            "text": " Because I have used examples of video tags for video tags"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 31.54,
+            "end": 35.54,
+            "text": " So let's go to video screen and let's roll the intro"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 44.54,
+            "end": 46.54,
+            "text": " Friends, I have made a video called Folder"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 46.54,
+            "end": 51.54,
+            "text": " And I will not waste time with the open with code of shift right click"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 51.54,
+            "end": 53.54,
+            "text": " In fact, I will make an index-trim"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 53.54,
+            "end": 55.54,
+            "text": " And today's video is video"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 55.54,
+            "end": 57.54,
+            "text": " How to play video"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 57.54,
+            "end": 59.54,
+            "text": " How to play video"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 59.54,
+            "end": 61.54,
+            "text": " How to play video in HTML file"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 61.54,
+            "end": 63.54,
+            "text": " How to play video in audio"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 63.54,
+            "end": 65.53999999999999,
+            "text": " How to play video in media"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 65.53999999999999,
+            "end": 67.53999999999999,
+            "text": " So, to add video, one step forward"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 67.53999999999999,
+            "end": 69.53999999999999,
+            "text": " I will copy it"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 69.53999999999999,
+            "end": 71.53999999999999,
+            "text": " Which is our video tag"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 71.53999999999999,
+            "end": 73.53999999999999,
+            "text": " It has a KSRC attribute"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 73.53999999999999,
+            "end": 75.53999999999999,
+            "text": " And some other attributes"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 75.53999999999999,
+            "end": 77.53999999999999,
+            "text": " Which I will discuss in the video"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 77.53999999999999,
+            "end": 79.53999999999999,
+            "text": " But first I will tell you"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 79.53999999999999,
+            "end": 81.53999999999999,
+            "text": " That the video is also written here"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 81.54,
+            "end": 83.54,
+            "text": " So if you have video mp4"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 83.54,
+            "end": 85.54,
+            "text": " You will have to play it"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 85.54,
+            "end": 87.54,
+            "text": " So let's see"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 87.54,
+            "end": 89.54,
+            "text": " I have put control here"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 89.54,
+            "end": 91.54,
+            "text": " And I will preview it"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 91.54,
+            "end": 93.54,
+            "text": " And you can see that this video is here"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 93.54,
+            "end": 95.54,
+            "text": " Now it is a very big video"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 95.54,
+            "end": 97.54,
+            "text": " So what can I do?"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 97.54,
+            "end": 99.54,
+            "text": " I can say that"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 99.54,
+            "end": 101.54,
+            "text": " I can say that this is called"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 101.54,
+            "end": 103.54,
+            "text": " And I will do pixels"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 103.54,
+            "end": 105.54,
+            "text": " And in fact, I need to click PX"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 105.54,
+            "end": 107.54,
+            "text": " I will only do 555"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 107.54,
+            "end": 109.54,
+            "text": " I don't need to click PX"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 109.54,
+            "end": 111.54,
+            "text": " And I don't need to click PX"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 111.54,
+            "end": 113.54,
+            "text": " So, as soon as I do 555"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 113.54,
+            "end": 115.54,
+            "text": " I will do it in an impact"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 115.54,
+            "end": 117.54,
+            "text": " I will do 555"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 117.54,
+            "end": 119.54,
+            "text": " So that it can be even smaller"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 119.54,
+            "end": 121.54,
+            "text": " In fact, I will do it in 255"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 121.54,
+            "end": 123.54,
+            "text": " And you can see that I have come here"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 123.54,
+            "end": 125.54,
+            "text": " And I will play it here"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 125.54,
+            "end": 127.54,
+            "text": " I can play it here"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 127.54,
+            "end": 129.54000000000002,
+            "text": " I have a good role in this video"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 129.54000000000002,
+            "end": 131.54000000000002,
+            "text": " What is my name?"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 131.54000000000002,
+            "end": 133.54000000000002,
+            "text": " What is your name?"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 133.54000000000002,
+            "end": 135.54000000000002,
+            "text": " What is your name?"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 135.54000000000002,
+            "end": 137.54000000000002,
+            "text": " What is your name?"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 137.54,
+            "end": 139.54,
+            "text": " You can play it here"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 139.54,
+            "end": 141.54,
+            "text": " Add some attributes"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 141.54,
+            "end": 143.54,
+            "text": " You should have a video"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 143.54,
+            "end": 145.54,
+            "text": " You can use it as a control"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 145.54,
+            "end": 147.54,
+            "text": " You can download it"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 147.54,
+            "end": 149.54,
+            "text": " You can use it as a control"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 149.54,
+            "end": 151.54,
+            "text": " You can mute it"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 151.54,
+            "end": 153.54,
+            "text": " You can do picture and picture"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 153.54,
+            "end": 155.54,
+            "text": " This is automatically used for browser"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 155.54,
+            "end": 157.54,
+            "text": " But I will tell you about some attributes"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 157.54,
+            "end": 159.54,
+            "text": " You can find out"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 159.54,
+            "end": 161.54,
+            "text": " And put the video file"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 161.54,
+            "end": 165.54,
+            "text": " This file can be used as an external URL"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 165.54,
+            "end": 169.54,
+            "text": " If I have uploaded some more videos on Amazon S3"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 169.54,
+            "end": 171.54,
+            "text": " I can add a URL here"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 171.54,
+            "end": 173.54,
+            "text": " It is not necessary to use your computer"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 173.54,
+            "end": 175.54,
+            "text": " You can also use your server"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 175.54,
+            "end": 177.54,
+            "text": " What is your control?"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 177.54,
+            "end": 179.54,
+            "text": " It is an ads video"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 179.54,
+            "end": 181.54,
+            "text": " Because we have seen"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 181.54,
+            "end": 183.54,
+            "text": " In the video"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 183.54,
+            "end": 185.54,
+            "text": " You are seeing the controls"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 185.54,
+            "end": 187.54,
+            "text": " What is this?"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 187.54,
+            "end": 189.54,
+            "text": " It looks like a browser"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 189.54,
+            "end": 191.54,
+            "text": " What will be your control?"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 191.54,
+            "end": 193.54,
+            "text": " Then you will play the auto"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 193.54,
+            "end": 195.54,
+            "text": " You can play the auto"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 195.54,
+            "end": 197.54,
+            "text": " You can play auto"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 197.54,
+            "end": 199.54,
+            "text": " You can play auto"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 199.54,
+            "end": 201.54,
+            "text": " What is your control?"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 201.54,
+            "end": 203.54,
+            "text": " What is your control?"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 203.54,
+            "end": 205.54,
+            "text": " You can play auto"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 205.54,
+            "end": 207.54,
+            "text": " I will play auto"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 207.54,
+            "end": 211.54,
+            "text": " And the next attribute is loop"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 211.54,
+            "end": 215.54,
+            "text": " I will play the loop"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 215.54,
+            "end": 217.54,
+            "text": " I will show you"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 217.54,
+            "end": 219.54,
+            "text": " You can play the loop"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 219.54,
+            "end": 221.54,
+            "text": " You can play auto"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 221.54,
+            "end": 223.54,
+            "text": " And if I play it"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 223.54,
+            "end": 225.54,
+            "text": " It will start from the start"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 225.54,
+            "end": 227.54,
+            "text": " So this loop is used"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 227.54,
+            "end": 229.54,
+            "text": " The next attribute is mutate"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 229.54,
+            "end": 231.54,
+            "text": " I will show you"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 231.54,
+            "end": 233.54,
+            "text": " I want to add videos"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 233.54,
+            "end": 235.54,
+            "text": " When I add videos here"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 235.54,
+            "end": 237.54,
+            "text": " I will add videos"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 237.54,
+            "end": 239.54,
+            "text": " I will demonstrate something"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 239.54,
+            "end": 241.54,
+            "text": " I will use mutate"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 241.54,
+            "end": 243.54,
+            "text": " I will not record videos"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 243.54,
+            "end": 245.54,
+            "text": " If you have any background noise"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 245.54,
+            "end": 247.54,
+            "text": " I will show you"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 247.54,
+            "end": 249.54,
+            "text": " This is the element"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 249.54,
+            "end": 251.54,
+            "text": " I will highlight this video"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 251.54,
+            "end": 253.54,
+            "text": " I want audio"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 253.54,
+            "end": 255.54,
+            "text": " I will mutate"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 255.54,
+            "end": 257.53999999999996,
+            "text": " You can use mutate"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 257.53999999999996,
+            "end": 259.53999999999996,
+            "text": " Postar"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 259.53999999999996,
+            "end": 261.53999999999996,
+            "text": " I will have a image"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 261.53999999999996,
+            "end": 263.53999999999996,
+            "text": " Download.jpg"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 263.53999999999996,
+            "end": 265.53999999999996,
+            "text": " If I write here"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 265.53999999999996,
+            "end": 267.53999999999996,
+            "text": " I write down.jpg"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 267.53999999999996,
+            "end": 269.53999999999996,
+            "text": " You will see"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 269.53999999999996,
+            "end": 271.53999999999996,
+            "text": " I will play this"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 271.53999999999996,
+            "end": 273.53999999999996,
+            "text": " You will see"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 273.53999999999996,
+            "end": 275.53999999999996,
+            "text": " You will see"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 275.54,
+            "end": 277.54,
+            "text": " Postar"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 277.54,
+            "end": 279.54,
+            "text": " Attribute"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 279.54,
+            "end": 281.54,
+            "text": " You can use this"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 281.54,
+            "end": 283.54,
+            "text": " You will see"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 283.54,
+            "end": 285.54,
+            "text": " Width and Height"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 285.54,
+            "end": 287.54,
+            "text": " You will see"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 287.54,
+            "end": 289.54,
+            "text": " I hope you will understand"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 289.54,
+            "end": 291.54,
+            "text": " I want to tell you"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 291.54,
+            "end": 293.54,
+            "text": " Audio"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 293.54,
+            "end": 295.54,
+            "text": " I want to make a website"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 295.54,
+            "end": 297.54,
+            "text": " For all the attributes"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 297.54,
+            "end": 299.54,
+            "text": " You can make a website"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 299.54,
+            "end": 301.54,
+            "text": " I will give you a quiz"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 301.54,
+            "end": 304.12,
+            "text": " Frank"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 304.12,
+            "end": 307.82,
+            "text": " Frank"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 307.82,
+            "end": 311.22,
+            "text": " There are for you"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 311.22,
+            "end": 313.46000000000004,
+            "text": " Salary"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 313.46000000000004,
+            "end": 315.98,
+            "text": "Magic"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 315.98,
+            "end": 318.98,
+            "text": " Audio"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 318.98,
+            "end": 321.26,
+            "text": " String"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 321.26,
+            "end": 321.54,
+            "text": "chen"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 321.54,
+            "end": 323.58000000000004,
+            "text": " String"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 325.26,
+            "end": 327.26,
+            "text": " String"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 327.26,
+            "end": 330.26,
+            "text": " Nd 끝�ate"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 330.26,
+            "end": 332.26,
+            "text": " I have to check the controls."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 332.26,
+            "end": 340.26,
+            "text": " If I don't see the audio, I can play the audio with the controls."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 340.26,
+            "end": 343.26,
+            "text": " What is the difference between the audio and the mouse?"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 343.26,
+            "end": 347.26,
+            "text": " Ok, so this audio is not allowed to mute it."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 347.26,
+            "end": 349.26,
+            "text": " I can also turn it on."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 349.26,
+            "end": 352.26,
+            "text": " Ok, so you have seen the difference between the audio and the mouse."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 352.26,
+            "end": 353.26,
+            "text": " Now what we will do is,"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 353.26,
+            "end": 356.26,
+            "text": " we will see the attributes of this audio."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 356.26,
+            "end": 359.26,
+            "text": " You know that the source video is cut."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 359.26,
+            "end": 362.26,
+            "text": " Then you will know that the controls are pause volume."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 362.26,
+            "end": 363.26,
+            "text": " Because we have seen it."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 363.26,
+            "end": 364.26,
+            "text": " What will we do with the auto?"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 364.26,
+            "end": 365.26,
+            "text": " We will play it automatically."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 365.26,
+            "end": 367.26,
+            "text": " If I play it here."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 367.26,
+            "end": 369.26,
+            "text": " What is the auto?"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 369.26,
+            "end": 371.26,
+            "text": " We will play it automatically."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 371.26,
+            "end": 373.26,
+            "text": " So what is the auto?"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 373.26,
+            "end": 375.26,
+            "text": " It is the audio."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 375.26,
+            "end": 378.26,
+            "text": " The next attribute is the loop."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 378.26,
+            "end": 379.26,
+            "text": " What will we do?"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 379.26,
+            "end": 381.26,
+            "text": " We will repeat it."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 381.26,
+            "end": 382.26,
+            "text": " If I want to loop it,"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 382.26,
+            "end": 383.26,
+            "text": " I will play it automatically."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 383.26,
+            "end": 384.26,
+            "text": " I will loop it."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 384.26,
+            "end": 394.26,
+            "text": " What is the difference between the mouse and the mouse?"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 394.26,
+            "end": 398.26,
+            "text": " I have done loop sorry."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 398.26,
+            "end": 399.26,
+            "text": " Just have done pause,"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 399.26,
+            "end": 402.26,
+            "text": " then we will check this."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 402.26,
+            "end": 406.26,
+            "text": " TheMattama makes an empty..."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 406.26,
+            "end": 409.26,
+            "text": " See the meaning."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 409.26,
+            "end": 412.26,
+            "text": " We have seen an empty multiple..."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 412.26,
+            "end": 418.26,
+            "text": " If you want to use your MP3 repeat, then you can use it."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 418.26,
+            "end": 422.26,
+            "text": " And then what will you do to mute the audio?"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 422.26,
+            "end": 426.26,
+            "text": " And definitely you don't want to buy default audio mute in most of the cases."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 426.26,
+            "end": 432.26,
+            "text": " But we will never want the audio muted and we can use it."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 432.26,
+            "end": 436.26,
+            "text": " By using it, we will use multiple audio."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 436.26,
+            "end": 440.26,
+            "text": " You can mute the audio with 5 or 6 audio."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 440.26,
+            "end": 444.26,
+            "text": " You can mute the audio with your mouse."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 444.26,
+            "end": 448.26,
+            "text": " You can use it with your hands or hands."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 448.26,
+            "end": 450.26,
+            "text": " You can use it with your hands or hands."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 450.26,
+            "end": 452.26,
+            "text": " So I hope you have enjoyed this video."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 452.26,
+            "end": 456.26,
+            "text": " I am going to share with you a preview."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 456.26,
+            "end": 458.26,
+            "text": " So I have explained this code to you."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 458.26,
+            "end": 462.26,
+            "text": " Preload attribute is the value of this."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 462.26,
+            "end": 464.26,
+            "text": " This is the default value."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 464.26,
+            "end": 468.26,
+            "text": " It indicates that the browser should not preload the audio at all."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 468.26,
+            "end": 472.26,
+            "text": " If you want to fetch the browser data from the first,"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 472.26,
+            "end": 474.26,
+            "text": " then you will use the preload attribute."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 474.26,
+            "end": 476.26,
+            "text": " Otherwise you won't use the preload attribute."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 476.26,
+            "end": 478.26,
+            "text": " Preload is equal to non default value."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 478.26,
+            "end": 480.26,
+            "text": " Preload is equal to meta data."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 480.26,
+            "end": 482.26,
+            "text": " It means that the browser is not only meta data."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 482.26,
+            "end": 486.26,
+            "text": " It will be preloaded about the audio file."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 486.26,
+            "end": 488.26,
+            "text": " It will be preloaded from the first."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 488.26,
+            "end": 490.26,
+            "text": " And what will be done by auto?"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 490.26,
+            "end": 492.26,
+            "text": " It will be preloaded by the entire audio."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 492.26,
+            "end": 494.26,
+            "text": " So preload is equal to auto."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 494.26,
+            "end": 496.26,
+            "text": " And auto will be low."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 496.26,
+            "end": 498.26,
+            "text": " So that when you play the user,"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 498.26,
+            "end": 500.26,
+            "text": " the audio will be saved."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 500.26,
+            "end": 502.26,
+            "text": " So preload attribute is equal to auto."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 502.26,
+            "end": 504.26,
+            "text": " And it is very difficult to use preload attribute."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 504.26,
+            "end": 506.26,
+            "text": " So I hope you have understood what preload attribute is."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 506.26,
+            "end": 508.26,
+            "text": " Before we start,"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 508.26,
+            "end": 510.26,
+            "text": " I want you to share this playlist with your friends."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 510.26,
+            "end": 512.26,
+            "text": " I am seeing that this is very difficult to do."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 512.26,
+            "end": 514.26,
+            "text": " We are going to use videos like this."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 514.26,
+            "end": 516.26,
+            "text": " I hope you have enjoyed this video."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 516.26,
+            "end": 518.26,
+            "text": " Like this video."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 518.26,
+            "end": 520.26,
+            "text": " And as you are focusing on this repository,"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 520.26,
+            "end": 522.26,
+            "text": " you are focusing on this repository."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 522.26,
+            "end": 524.26,
+            "text": " You can also start this repository."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 524.26,
+            "end": 528.26,
+            "text": " Your star will help you to get free courses."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 528.26,
+            "end": 530.26,
+            "text": " So this was about audio and video tags."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 530.26,
+            "end": 532.26,
+            "text": " I told you all the attributes."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 532.26,
+            "end": 534.26,
+            "text": " And you guys definitely use this."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 534.26,
+            "end": 536.26,
+            "text": " I will give you all the measures."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 536.26,
+            "end": 538.26,
+            "text": " So that you can try out these things."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 538.26,
+            "end": 540.26,
+            "text": " Many people asked"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 540.26,
+            "end": 542.26,
+            "text": " what we can use for replicas."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 542.26,
+            "end": 544.26,
+            "text": " I have not used this in this course."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 544.26,
+            "end": 546.26,
+            "text": " But replicas.com is an amazing website."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 546.26,
+            "end": 548.26,
+            "text": " If you want to use this in your phone,"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 548.26,
+            "end": 550.26,
+            "text": " use it in your phone,"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 550.26,
+            "end": 552.26,
+            "text": " if you want to use it in your phone,"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 552.26,
+            "end": 554.26,
+            "text": " it can be used for your wallet,"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 554.26,
+            "end": 556.26,
+            "text": " and for your Android wallet."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 556.26,
+            "end": 558.26,
+            "text": " You can try it for your Android wallet."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 558.26,
+            "end": 560.26,
+            "text": " So that you can try it for your Android wallet."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 560.26,
+            "end": 562.26,
+            "text": " I am also trying to use this in my own app."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 562.26,
+            "end": 564.26,
+            "text": " Most of the people who want to use this app"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 564.26,
+            "end": 566.26,
+            "text": " prefer this app."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 566.26,
+            "end": 568.26,
+            "text": " I have created this app in my own app."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 568.26,
+            "end": 570.26,
+            "text": " But personally, I use this app in my own app."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 570.26,
+            "end": 572.26,
+            "text": " And there are also videos like this."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 572.26,
+            "end": 574.26,
+            "text": " Next topic is SVG."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 574.26,
+            "end": 576.26,
+            "text": " It is related to media."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 576.26,
+            "end": 578.26,
+            "text": " It is a format."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 578.26,
+            "end": 580.26,
+            "text": " You can create an image"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 580.26,
+            "end": 582.26,
+            "text": " with a very high graphics."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 582.26,
+            "end": 584.26,
+            "text": " It is a vector image."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 584.26,
+            "end": 586.26,
+            "text": " You can make this in this app."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 586.26,
+            "end": 588.26,
+            "text": " So SVG is used in the same way."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 588.26,
+            "end": 590.26,
+            "text": " It is used in the same way."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 590.26,
+            "end": 592.26,
+            "text": " It is used in the same way."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 592.26,
+            "end": 594.26,
+            "text": " If I add SVG here,"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 594.26,
+            "end": 596.26,
+            "text": " then SVG will come here."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 596.26,
+            "end": 598.26,
+            "text": " This is the circular SVG."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 598.26,
+            "end": 600.26,
+            "text": " Video, audio, SVG"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 600.26,
+            "end": 602.26,
+            "text": " are the same in the online elements."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 602.26,
+            "end": 604.26,
+            "text": " We are looking at the online elements."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 604.26,
+            "end": 606.26,
+            "text": " Now, what is here?"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 606.26,
+            "end": 608.26,
+            "text": " You can save SVG file from different elements."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 608.26,
+            "end": 610.26,
+            "text": " You can save SVG file from different elements."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 610.26,
+            "end": 612.26,
+            "text": " I will write here."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 612.26,
+            "end": 614.26,
+            "text": " I will write here."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 614.26,
+            "end": 616.26,
+            "text": " I will save the content of SVG."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 616.26,
+            "end": 618.26,
+            "text": " If I write here,"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 618.26,
+            "end": 620.26,
+            "text": " I will write here."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 620.26,
+            "end": 622.26,
+            "text": " I will write this."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 622.26,
+            "end": 624.26,
+            "text": " I will write here."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 624.26,
+            "end": 626.26,
+            "text": " I will not see this."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 626.26,
+            "end": 628.26,
+            "text": " If I write here."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 628.26,
+            "end": 630.26,
+            "text": " I will write my SVG image."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 630.26,
+            "end": 632.26,
+            "text": " You will see here."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 632.26,
+            "end": 634.26,
+            "text": " I will write here."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 634.26,
+            "end": 636.26,
+            "text": " I will not see SVG image."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 636.26,
+            "end": 638.26,
+            "text": " Why?"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 638.26,
+            "end": 640.26,
+            "text": " It is because of SVG."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 640.26,
+            "end": 642.26,
+            "text": " I write in the file in browser."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 642.26,
+            "end": 646.26,
+            "text": " If you want to see SVG file in browser,"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 646.26,
+            "end": 648.26,
+            "text": " you will see a declaration."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 648.26,
+            "end": 650.26,
+            "text": " I will show you."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 650.26,
+            "end": 652.26,
+            "text": " I will show you the file not showing."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 652.26,
+            "end": 654.26,
+            "text": " This is the stack or the answer."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 654.26,
+            "end": 656.26,
+            "text": " I will write here."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 656.26,
+            "end": 658.26,
+            "text": " I will show you."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 658.26,
+            "end": 660.26,
+            "text": " I will show you."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 660.26,
+            "end": 662.26,
+            "text": " You will have to add this."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 662.26,
+            "end": 664.26,
+            "text": " Name-space-dialization."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 664.26,
+            "end": 666.26,
+            "text": " You will have to add SVG file."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 666.26,
+            "end": 668.26,
+            "text": " You will see SVG file."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 668.26,
+            "end": 670.26,
+            "text": " You will see SVG file."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 670.26,
+            "end": 672.26,
+            "text": " This is important."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 672.26,
+            "end": 674.26,
+            "text": " You will not have to make websites in future."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 674.26,
+            "end": 676.26,
+            "text": " I will write here."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 676.26,
+            "end": 678.26,
+            "text": " I will write here."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 678.26,
+            "end": 680.26,
+            "text": " I will tell you."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 680.26,
+            "end": 682.26,
+            "text": " I will tell you."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 682.26,
+            "end": 684.26,
+            "text": " I will not have problem."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 684.26,
+            "end": 686.26,
+            "text": " The next topic is iPhones."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 686.26,
+            "end": 688.26,
+            "text": " I will tell you."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 688.26,
+            "end": 690.26,
+            "text": " It is very simple."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 690.26,
+            "end": 692.26,
+            "text": " You can embed an other website."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 692.26,
+            "end": 694.26,
+            "text": " I will embed this website."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 694.26,
+            "end": 696.26,
+            "text": " I can use this website."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 696.26,
+            "end": 698.26,
+            "text": " I will copy this."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 698.26,
+            "end": 702.26,
+            "text": " I will paste this URL."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 702.26,
+            "end": 704.26,
+            "text": " I will paste it."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 704.26,
+            "end": 706.26,
+            "text": " You will see."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 706.26,
+            "end": 708.26,
+            "text": " The entire website has embed."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 708.26,
+            "end": 710.26,
+            "text": " If you want to embed this website."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 710.26,
+            "end": 712.26,
+            "text": " If you want to embed this website."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 712.26,
+            "end": 714.26,
+            "text": " You can embed it from here."
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 714.26,
+            "end": 720.26,
+            "text": " I will increase the height of the work, so width is equal to width and width is equal to"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 720.26,
+            "end": 724.26,
+            "text": " I will do 22 height is equal to 444"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 724.26,
+            "end": 730.26,
+            "text": " so here is something like this, now definitely this width was increased, so it is in this line"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 730.26,
+            "end": 734.26,
+            "text": " but if I increase the width, I will do it in this way, 322"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 734.26,
+            "end": 740.26,
+            "text": " so here the entire MBAD is my website, you can see this website"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 740.26,
+            "end": 742.26,
+            "text": " you can embed it, one more use of the iFrame Youtube video"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 742.26,
+            "end": 750.26,
+            "text": " if you want to share the video with your friends, then you can also use the iFrame code"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 750.26,
+            "end": 756.26,
+            "text": " if you want to start a particular time, then you can also do it here"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 756.26,
+            "end": 760.26,
+            "text": " you can share it at the point where you can start a time, you can also do it here"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 760.26,
+            "end": 766.26,
+            "text": " if you want to start a video, then I will do it in the share"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 766.26,
+            "end": 770.26,
+            "text": " I will do it in the share, then I will do the embed, I will start at 1219"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 770.26,
+            "end": 778.26,
+            "text": " and then copy it, then I will put it in my code, I will comment in this iFrame"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 778.26,
+            "end": 782.26,
+            "text": " and then I will add it in the iFrame, so that you can see the code in the size"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 782.26,
+            "end": 788.26,
+            "text": " so now what I will do is, after I paste it, I will show you the document"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 788.26,
+            "end": 794.26,
+            "text": " this video is embedded here, so I hope you will understand it"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 794.26,
+            "end": 798.26,
+            "text": " and I am not only in the media HTML, I am pretty much in it"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 798.26,
+            "end": 804.26,
+            "text": " I will see a lot of things in every topic, but that is all about the media HTML"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 804.26,
+            "end": 808.26,
+            "text": " I am not in the audio video, this is what you will use in 95% of the time"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 808.26,
+            "end": 810.26,
+            "text": " now I will give you a quick quiz"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 810.26,
+            "end": 818.26,
+            "text": " and your quick quiz is that create a website which shows videos of different categories"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 818.26,
+            "end": 820.26,
+            "text": " and audios of different categories"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 820.26,
+            "end": 826.26,
+            "text": " you can use YouTube videos in an iFrame using YouTube's embedding feature"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 826.26,
+            "end": 830.26,
+            "text": " so what you have to do is, you have to make a website"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 830.26,
+            "end": 834.26,
+            "text": " which will get a lot of content, you will use video audio tags"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 834.26,
+            "end": 838.26,
+            "text": " and use this share feature of YouTube"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 838.26,
+            "end": 842.26,
+            "text": " I have embedded this video here, you can also embed it"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 842.26,
+            "end": 844.26,
+            "text": " and I will show you a very big website"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 844.26,
+            "end": 846.26,
+            "text": " you can give me a comment on the github"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 846.26,
+            "end": 850.26,
+            "text": " and you can also explain the code to me"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 850.26,
+            "end": 852.26,
+            "text": " but you need to attempt this quiz"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 852.26,
+            "end": 854.26,
+            "text": " and write a signal batch in the comment section"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 854.26,
+            "end": 856.26,
+            "text": " and access the playlist"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 856.26,
+            "end": 858.26,
+            "text": " like the video, write a signal batch"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 858.26,
+            "end": 860.26,
+            "text": " and write a signal batch in the video"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 860.26,
+            "end": 862.26,
+            "text": " thank you so much for watching this video"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 862.26,
+            "end": 864.26,
+            "text": " and I will see you next time"
+        },
+        {
+            "number": "videoplayback (4).mp4",
+            "title": "videoplayback (4)",
+            "start": 874.26,
+            "end": 876.26,
+            "text": " bye"
+        }
+    ],
+    "text": " Today's video we will go to audio, video and media elements such as KSTML We saw in our very first video that we can embed videos inside the HTML Today I will tell you how to auto play KSTML How to use mutated video and how to enable and disable the control of the video Along with that, we will also see about the audio closely How to show the video in the video Like this video and subscribe to our channel And also like this video and subscribe to our channel Because I have used examples of video tags for video tags So let's go to video screen and let's roll the intro Friends, I have made a video called Folder And I will not waste time with the open with code of shift right click In fact, I will make an index-trim And today's video is video How to play video How to play video How to play video in HTML file How to play video in audio How to play video in media So, to add video, one step forward I will copy it Which is our video tag It has a KSRC attribute And some other attributes Which I will discuss in the video But first I will tell you That the video is also written here So if you have video mp4 You will have to play it So let's see I have put control here And I will preview it And you can see that this video is here Now it is a very big video So what can I do? I can say that I can say that this is called And I will do pixels And in fact, I need to click PX I will only do 555 I don't need to click PX And I don't need to click PX So, as soon as I do 555 I will do it in an impact I will do 555 So that it can be even smaller In fact, I will do it in 255 And you can see that I have come here And I will play it here I can play it here I have a good role in this video What is my name? What is your name? What is your name? What is your name? You can play it here Add some attributes You should have a video You can use it as a control You can download it You can use it as a control You can mute it You can do picture and picture This is automatically used for browser But I will tell you about some attributes You can find out And put the video file This file can be used as an external URL If I have uploaded some more videos on Amazon S3 I can add a URL here It is not necessary to use your computer You can also use your server What is your control? It is an ads video Because we have seen In the video You are seeing the controls What is this? It looks like a browser What will be your control? Then you will play the auto You can play the auto You can play auto You can play auto What is your control? What is your control? You can play auto I will play auto And the next attribute is loop I will play the loop I will show you You can play the loop You can play auto And if I play it It will start from the start So this loop is used The next attribute is mutate I will show you I want to add videos When I add videos here I will add videos I will demonstrate something I will use mutate I will not record videos If you have any background noise I will show you This is the element I will highlight this video I want audio I will mutate You can use mutate Postar I will have a image Download.jpg If I write here I write down.jpg You will see I will play this You will see You will see Postar Attribute You can use this You will see Width and Height You will see I hope you will understand I want to tell you Audio I want to make a website For all the attributes You can make a website I will give you a quiz Frank Frank There are for you SalaryMagic Audio Stringchen String String Nd 끝�ate I have to check the controls. If I don't see the audio, I can play the audio with the controls. What is the difference between the audio and the mouse? Ok, so this audio is not allowed to mute it. I can also turn it on. Ok, so you have seen the difference between the audio and the mouse. Now what we will do is, we will see the attributes of this audio. You know that the source video is cut. Then you will know that the controls are pause volume. Because we have seen it. What will we do with the auto? We will play it automatically. If I play it here. What is the auto? We will play it automatically. So what is the auto? It is the audio. The next attribute is the loop. What will we do? We will repeat it. If I want to loop it, I will play it automatically. I will loop it. What is the difference between the mouse and the mouse? I have done loop sorry. Just have done pause, then we will check this. TheMattama makes an empty... See the meaning. We have seen an empty multiple... If you want to use your MP3 repeat, then you can use it. And then what will you do to mute the audio? And definitely you don't want to buy default audio mute in most of the cases. But we will never want the audio muted and we can use it. By using it, we will use multiple audio. You can mute the audio with 5 or 6 audio. You can mute the audio with your mouse. You can use it with your hands or hands. You can use it with your hands or hands. So I hope you have enjoyed this video. I am going to share with you a preview. So I have explained this code to you. Preload attribute is the value of this. This is the default value. It indicates that the browser should not preload the audio at all. If you want to fetch the browser data from the first, then you will use the preload attribute. Otherwise you won't use the preload attribute. Preload is equal to non default value. Preload is equal to meta data. It means that the browser is not only meta data. It will be preloaded about the audio file. It will be preloaded from the first. And what will be done by auto? It will be preloaded by the entire audio. So preload is equal to auto. And auto will be low. So that when you play the user, the audio will be saved. So preload attribute is equal to auto. And it is very difficult to use preload attribute. So I hope you have understood what preload attribute is. Before we start, I want you to share this playlist with your friends. I am seeing that this is very difficult to do. We are going to use videos like this. I hope you have enjoyed this video. Like this video. And as you are focusing on this repository, you are focusing on this repository. You can also start this repository. Your star will help you to get free courses. So this was about audio and video tags. I told you all the attributes. And you guys definitely use this. I will give you all the measures. So that you can try out these things. Many people asked what we can use for replicas. I have not used this in this course. But replicas.com is an amazing website. If you want to use this in your phone, use it in your phone, if you want to use it in your phone, it can be used for your wallet, and for your Android wallet. You can try it for your Android wallet. So that you can try it for your Android wallet. I am also trying to use this in my own app. Most of the people who want to use this app prefer this app. I have created this app in my own app. But personally, I use this app in my own app. And there are also videos like this. Next topic is SVG. It is related to media. It is a format. You can create an image with a very high graphics. It is a vector image. You can make this in this app. So SVG is used in the same way. It is used in the same way. It is used in the same way. If I add SVG here, then SVG will come here. This is the circular SVG. Video, audio, SVG are the same in the online elements. We are looking at the online elements. Now, what is here? You can save SVG file from different elements. You can save SVG file from different elements. I will write here. I will write here. I will save the content of SVG. If I write here, I will write here. I will write this. I will write here. I will not see this. If I write here. I will write my SVG image. You will see here. I will write here. I will not see SVG image. Why? It is because of SVG. I write in the file in browser. If you want to see SVG file in browser, you will see a declaration. I will show you. I will show you the file not showing. This is the stack or the answer. I will write here. I will show you. I will show you. You will have to add this. Name-space-dialization. You will have to add SVG file. You will see SVG file. You will see SVG file. This is important. You will not have to make websites in future. I will write here. I will write here. I will tell you. I will tell you. I will not have problem. The next topic is iPhones. I will tell you. It is very simple. You can embed an other website. I will embed this website. I can use this website. I will copy this. I will paste this URL. I will paste it. You will see. The entire website has embed. If you want to embed this website. If you want to embed this website. You can embed it from here. I will increase the height of the work, so width is equal to width and width is equal to I will do 22 height is equal to 444 so here is something like this, now definitely this width was increased, so it is in this line but if I increase the width, I will do it in this way, 322 so here the entire MBAD is my website, you can see this website you can embed it, one more use of the iFrame Youtube video if you want to share the video with your friends, then you can also use the iFrame code if you want to start a particular time, then you can also do it here you can share it at the point where you can start a time, you can also do it here if you want to start a video, then I will do it in the share I will do it in the share, then I will do the embed, I will start at 1219 and then copy it, then I will put it in my code, I will comment in this iFrame and then I will add it in the iFrame, so that you can see the code in the size so now what I will do is, after I paste it, I will show you the document this video is embedded here, so I hope you will understand it and I am not only in the media HTML, I am pretty much in it I will see a lot of things in every topic, but that is all about the media HTML I am not in the audio video, this is what you will use in 95% of the time now I will give you a quick quiz and your quick quiz is that create a website which shows videos of different categories and audios of different categories you can use YouTube videos in an iFrame using YouTube's embedding feature so what you have to do is, you have to make a website which will get a lot of content, you will use video audio tags and use this share feature of YouTube I have embedded this video here, you can also embed it and I will show you a very big website you can give me a comment on the github and you can also explain the code to me but you need to attempt this quiz and write a signal batch in the comment section and access the playlist like the video, write a signal batch and write a signal batch in the video thank you so much for watching this video and I will see you next time bye"
+}

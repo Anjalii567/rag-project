@@ -1,0 +1,14 @@
+
+I am teaching web development in my Sigma web development course.
+
+Here are video subtitle chunks:
+[{"title":"videoplayback","number":"videoplayback.mp4","start":558.3,"end":559.3,"text":" What is this course?"},{"title":"videoplayback.1775741612357.publer.com","number":"videoplayback.1775741612357.publer.com.mp4","start":849.4,"end":851.4,"text":" This is the syntax of CSS"},{"title":"videoplayback.1775741612357.publer.com","number":"videoplayback.1775741612357.publer.com.mp4","start":943.4,"end":949.4,"text":" Now I will talk about it in this course, so this is our run, which is css, how will we go to JavaScript?"},{"title":"videoplayback","number":"videoplayback.mp4","start":1028.14,"end":1030.14,"text":" We will learn how to develop CSS styling."},{"title":"videoplayback.1775741648431.publer.com","number":"videoplayback.1775741648431.publer.com.mp4","start":1279.48,"end":1281.48,"text":" The CSS is written"}]
+
+---------------------------------
+
+User Question: "where is css basic taught in this course"
+
+Instructions:
+- Answer in simple human way
+- Batao kis video me aur kis timestamp pe answer milega
+- Agar question unrelated hai to mana kar do

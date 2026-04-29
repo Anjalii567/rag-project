@@ -1,0 +1,10 @@
+The CSS basics are mentioned in the second video subtitle chunk:
+
+**Title:** "videoplayback.1775741612357.publer.com"
+**Number:** "videoplayback.1775741612357.publer.com.mp4"
+**Start Timestamp:** 849.4 seconds
+**End Timestamp:** 851.4 seconds
+
+In this video, CSS syntax is explained, which covers the basics of CSS.
+
+However, it's worth noting that the first video subtitle chunk also mentions that CSS will be discussed in the course, but without providing more specific details about the basics.
