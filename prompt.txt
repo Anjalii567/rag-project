@@ -2,11 +2,11 @@
 I am teaching web development in my Sigma web development course.
 
 Here are video subtitle chunks:
-[{"title":"videoplayback","number":"videoplayback.mp4","start":558.3,"end":559.3,"text":" What is this course?"},{"title":"videoplayback.1775741612357.publer.com","number":"videoplayback.1775741612357.publer.com.mp4","start":849.4,"end":851.4,"text":" This is the syntax of CSS"},{"title":"videoplayback.1775741612357.publer.com","number":"videoplayback.1775741612357.publer.com.mp4","start":943.4,"end":949.4,"text":" Now I will talk about it in this course, so this is our run, which is css, how will we go to JavaScript?"},{"title":"videoplayback","number":"videoplayback.mp4","start":1028.14,"end":1030.14,"text":" We will learn how to develop CSS styling."},{"title":"videoplayback.1775741648431.publer.com","number":"videoplayback.1775741648431.publer.com.mp4","start":1279.48,"end":1281.48,"text":" The CSS is written"}]
+[{"title":"videoplayback (4)","number":"videoplayback (4).mp4","start":874.26,"end":876.26,"text":" bye"},{"title":"videoplayback (4)","number":"videoplayback (4).mp4","start":321.26,"end":321.54,"text":"chen"},{"title":"videoplayback (1) - Copy","number":"videoplayback (1) - Copy.mp4","start":196.0,"end":198.0,"text":" It is from H2"},{"title":"videoplayback (1)","number":"videoplayback (1).mp4","start":196.0,"end":198.0,"text":" It is from H2"},{"title":"videoplayback","number":"videoplayback.mp4","start":196.0,"end":198.0,"text":" It is from H2"}]
 
 ---------------------------------
 
-User Question: "where is css basic taught in this course"
+User Question: "hn"
 
 Instructions:
 - Answer in simple human way
